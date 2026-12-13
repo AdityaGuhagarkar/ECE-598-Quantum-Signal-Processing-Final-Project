@@ -7,11 +7,11 @@
   "utils.py": "notebooks/exploratory/utils.py",
   "notebooks/play.ipynb": "notebooks/exploratory/play.ipynb",
   "figure.txt": "docs/figure_plan.md",
-  "petz_expected_fidelity_vs_p.pdf": "figures/archived/root/petz_expected_fidelity_vs_p.pdf",
-  "notebooks/oaa_vs_fixed_point_qsvt.pdf": "figures/archived/notebooks/oaa_vs_fixed_point_qsvt.pdf",
-  "notebooks/petz_expected_fidelity_vs_p.pdf": "figures/archived/notebooks/petz_expected_fidelity_vs_p.pdf",
-  "notebooks/direct_vs_polar_k_steps.pdf": "figures/archived/notebooks/direct_vs_polar_k_steps.pdf",
-  "notebooks/petz_p_gamma_heatmap.pdf": "figures/archived/notebooks/petz_p_gamma_heatmap.pdf",
-  "notebooks/ad_spectrum_and_qsvt_vs_oaa.pdf": "figures/archived/notebooks/ad_spectrum_and_qsvt_vs_oaa.pdf",
-  "notebooks/direct_vs_fixed_point_polar_qsvt.pdf": "figures/archived/notebooks/direct_vs_fixed_point_polar_qsvt.pdf"
+  "petz_expected_fidelity_vs_p.pdf": "figures/petz_state_fidelity_vs_p.pdf",
+  "notebooks/oaa_vs_fixed_point_qsvt.pdf": "figures/oaa_vs_fixed_point_qsvt.pdf",
+  "notebooks/petz_expected_fidelity_vs_p.pdf": "figures/petz_entanglement_fidelity_vs_p.pdf",
+  "notebooks/direct_vs_polar_k_steps.pdf": "figures/direct_vs_polar_k_steps.pdf",
+  "notebooks/petz_p_gamma_heatmap.pdf": "figures/petz_erasure_damping_heatmap.pdf",
+  "notebooks/ad_spectrum_and_qsvt_vs_oaa.pdf": "figures/ad_spectrum_and_qsvt_vs_oaa.pdf",
+  "notebooks/direct_vs_fixed_point_polar_qsvt.pdf": "figures/direct_vs_fixed_point_polar_qsvt.pdf"
 }

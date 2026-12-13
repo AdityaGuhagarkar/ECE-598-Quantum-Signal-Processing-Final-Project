@@ -1,23 +1,20 @@
-# Figure archive
+# Result Plots
 
-All seven supplied PDFs are preserved byte for byte. The two original
-locations are represented separately because the identically named fidelity
-plots have different contents.
+Current results for the `[[4,2,2]]` CSS code.
 
-| Original location | Archived file |
+| Plot | Description |
 | --- | --- |
-| Repository root | [`petz_expected_fidelity_vs_p.pdf`](archived/root/petz_expected_fidelity_vs_p.pdf) |
-| `notebooks/` | [`petz_expected_fidelity_vs_p.pdf`](archived/notebooks/petz_expected_fidelity_vs_p.pdf) |
-| `notebooks/` | [`petz_p_gamma_heatmap.pdf`](archived/notebooks/petz_p_gamma_heatmap.pdf) |
-| `notebooks/` | [`direct_vs_polar_k_steps.pdf`](archived/notebooks/direct_vs_polar_k_steps.pdf) |
-| `notebooks/` | [`oaa_vs_fixed_point_qsvt.pdf`](archived/notebooks/oaa_vs_fixed_point_qsvt.pdf) |
-| `notebooks/` | [`direct_vs_fixed_point_polar_qsvt.pdf`](archived/notebooks/direct_vs_fixed_point_polar_qsvt.pdf) |
-| `notebooks/` | [`ad_spectrum_and_qsvt_vs_oaa.pdf`](archived/notebooks/ad_spectrum_and_qsvt_vs_oaa.pdf) |
+| [State fidelity versus erasure probability](petz_state_fidelity_vs_p.pdf) | Direct Petz recovery compared with the unencoded two-qubit state-fidelity baseline. |
+| [Entanglement fidelity versus erasure probability](petz_entanglement_fidelity_vs_p.pdf) | Direct Petz recovery compared with the unencoded two-qubit entanglement-fidelity baseline. |
+| [Erasure and amplitude-damping heatmap](petz_erasure_damping_heatmap.pdf) | Expected entanglement fidelity versus erasure probability and damping rate. |
+| [Direct Petz and polar-QSVT](direct_vs_polar_k_steps.pdf) | Expected entanglement fidelity for different numbers of reflection pairs. |
+| [OAA and fixed-point QSVT](oaa_vs_fixed_point_qsvt.pdf) | Single-erasure entanglement fidelity versus the number of reflection pairs. |
+| [Direct Petz and fixed-point polar-QSVT](direct_vs_fixed_point_polar_qsvt.pdf) | Expected entanglement fidelity versus erasure probability for different iteration counts. |
+| [Damping spectrum and noise-adapted recovery](ad_spectrum_and_qsvt_vs_oaa.pdf) | Singular-value spectra and recovery fidelity for amplitude damping at `gamma = 0.2`. |
 
-These are original saved artifacts. Their filenames do not establish which
-notebook revision generated them. In particular, the notebook contains
-multiple cells that overwrite the fidelity and heatmap filenames.
+State fidelity and entanglement fidelity are reported separately, with
+their corresponding unencoded baselines. Definitions are given in the
+[implementation notes](../docs/implementation.md).
 
-New exports belong in `generated/`, which Git ignores by default. Review
-and explicitly add selected outputs when they are ready to share. See
-[`docs/inspection.md`](../docs/inspection.md) for interpretation limits.
+Run `python examples/decoder_422.py` from the project root to export the
+decoder circuit to `generated/decoder_422.svg`.

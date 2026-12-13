@@ -54,8 +54,8 @@ This runs twelve stage assertions and saves the circuit diagram to
 src/petz_qsvt/           CSS encoding, erasure channels, and Petz/QSVT recovery
 examples/               Decoder verification and circuit export
 notebooks/              Derivations, numerical studies, and circuit comparisons
-notebooks/exploratory/  Preliminary calculations
-figures/archived/       Saved PDF figures
+notebooks/exploratory/  Supporting calculations
+figures/                Current result plots and figure index
 figures/generated/      Generated circuit diagrams and local outputs
 docs/                   Technical notes and validation records
 pyproject.toml          Package configuration and dependencies
@@ -76,19 +76,23 @@ jupyter lab
 | [`ali_petz_recovery.ipynb`](notebooks/ali_petz_recovery.ipynb) | Self-contained qutrit circuit prototype. |
 
 Run cells in order using the project environment. Skip notebook `%pip`
-cells if dependencies are already installed. Some plotting cells reuse
-output filenames; use distinct filenames when saving multiple variants.
+cells if dependencies are already installed.
 
-## Scope and Validation
+## Results
+
+The [result plots](figures/README.md) include state and entanglement
+fidelity versus erasure probability, the erasure-and-damping heatmap,
+and comparisons of direct Petz, fixed-reflection OAA, and fixed-point
+polar-QSVT recovery. All current PDF plots are collected in `figures/`.
+
+## Implementation and Validation
 
 The reusable library supports the `[[4,2,2]]` code. Its QSVT implementation
-uses dense matrix gates and numerical phase optimization for small-system
-simulation; elementary-gate synthesis and global optimization guarantees
-are outside its scope. Petz recovery returns logical information directly.
+uses dense matrix gates and numerical phase optimization. Petz recovery
+returns logical information directly.
 
-The damping studies evaluate erasure-derived recovery under additional
-noise. Metric conventions, channel-normalization issues, and plot-label
-corrections needed in the exploratory notebook are recorded in the
-[technical notes](docs/inspection.md). Execution checks are recorded in
-the [validation report](docs/validation.md), and saved PDFs are indexed in
-the [figure archive](figures/README.md).
+The heatmap evaluates erasure-derived recovery under additional amplitude
+damping. The spectrum comparison studies noise-adapted recovery.
+[Implementation notes](docs/implementation.md) define the registers and
+fidelity metrics. Example execution and package checks are recorded in the
+[validation report](docs/validation.md).

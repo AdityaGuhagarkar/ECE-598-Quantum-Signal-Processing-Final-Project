@@ -1,10 +1,10 @@
-# Original figure plan
+# Figures
 
-The original `figure.txt` listed three intended outputs:
+The [result plots](../figures/README.md) cover fidelity versus erasure
+probability, the erasure-and-damping heatmap, and recovery-method comparisons.
 
-- A circuit diagram.
-- Fidelity versus physical erasure probability.
-- A two-dimensional heatmap.
+The decoder example exports its circuit diagram into `figures/generated/`:
 
-The existing saved PDFs are indexed in [`figures/README.md`](../figures/README.md).
-The decoder example exports a new SVG into `figures/generated/`.
+```bash
+python examples/decoder_422.py
+```
