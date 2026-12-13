@@ -1,0 +1,28 @@
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Packaging outputs
+build/
+dist/
+
+# Notebook checkpoints and local exports
+.ipynb_checkpoints/
+notebooks/**/*.pdf
+figures/generated/*
+!figures/generated/.gitkeep
+
+# Local editor, OS, and environment files
+.DS_Store
+.idea/
+.vscode/
+.env
+.env.*
+!.env.example
+*.log

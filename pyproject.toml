@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ece598-petz-qsvt"
+version = "0.1.0"
+description = "Small-system Petz and polar-QSVT erasure recovery simulations for the [[4,2,2]] CSS code"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "cirq-core>=1.7,<2",
+    "numpy>=2,<3",
+    "scipy>=1.12,<2",
+]
+
+[project.optional-dependencies]
+notebooks = [
+    "ipython>=8",
+    "jupyterlab>=4,<5",
+    "matplotlib>=3.8,<4",
+    "qiskit>=2,<3",
+    "qutip>=5,<6",
+]
+
+[project.urls]
+Repository = "https://github.com/AdityaGuhagarkar/ECE-598-Quantum-Signal-Processing-Final-Project"
+"Original project" = "https://github.com/NolanHeffner/ECE-598-Petz-QSVT"
+
+[project.scripts]
+petz-qsvt = "petz_qsvt.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
