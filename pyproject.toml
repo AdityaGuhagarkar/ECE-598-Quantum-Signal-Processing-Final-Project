@@ -25,7 +25,6 @@ notebooks = [
 
 [project.urls]
 Repository = "https://github.com/AdityaGuhagarkar/ECE-598-Quantum-Signal-Processing-Final-Project"
-"Original project" = "https://github.com/NolanHeffner/ECE-598-Petz-QSVT"
 
 [project.scripts]
 petz-qsvt = "petz_qsvt.__main__:main"

@@ -92,9 +92,3 @@ corrections needed in the exploratory notebook are recorded in the
 [technical notes](docs/inspection.md). Execution checks are recorded in
 the [validation report](docs/validation.md), and saved PDFs are indexed in
 the [figure archive](figures/README.md).
-
-## Acknowledgments
-
-Based on the original
-[ECE-598-Petz-QSVT project](https://github.com/NolanHeffner/ECE-598-Petz-QSVT).
-The decoder example also retains its original Colab source reference.
